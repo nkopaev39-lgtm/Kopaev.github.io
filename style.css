@@ -1,0 +1,91 @@
+.lolik{
+width: 170px;
+height: 170px;
+border-radius: 100%;
+margin-left: 55px;
+margin-top: 40px;
+}
+ .left{
+            width: 20%;
+        }
+        .right{
+            width: 70%;
+        }
+        .left {background-color: #323b4c;
+        h1{color: white;}
+        h2{color: white;}
+        h3{color: white;}
+        p{color: white;}
+        em{color: white;}
+        Ul{color: white;}
+        p{line-height: 1;}
+        a {
+            color: white;
+            margin-left: 55px;
+        }
+        H2 {
+            margin-left: 55px;
+        }
+        H3 {
+            margin-left: 55px;
+        }
+        em {
+            margin-left: 55px;
+        }
+        ul {
+            margin-left: 35px;
+        }
+}
+        .right {background-color: white;
+        h1{color: #343A4C;}
+        h2{color: #343A4C;}
+        h3{color: #343A4C;}
+        h4{color: #343A4C;}
+        h5{color: #343A4C;}
+        p{color: #343A4C;}
+        em{color: #343A4C;}
+        Ul{color: #343A4C;}
+        H2 {
+            margin-left: 10px;
+        }
+        H3 {
+            margin-left: 55px;
+        }
+        em {
+            margin-left: 5px;
+        }
+        ul {
+            margin-left: 35px;
+        }
+        H1 {
+            margin-left: 55px;
+        }
+        H4 {
+            margin-left: 10px;
+        }
+        H5 {
+            margin-left: 55px;
+        }
+        H2 {
+            margin-right: 55px;
+        }
+        H3 {
+            margin-right: 55px;
+        }
+        em {
+            margin-right: 55px;
+        }
+        ul {
+            margin-right: 1px;
+        }
+        H1 {
+            margin-right: 55px;
+        }
+        H4 {
+            margin-right: 55px;
+        }
+        H5 {
+            margin-right: 55px;
+        }
+        
+}     
